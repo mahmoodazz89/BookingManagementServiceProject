@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BookingManagementServiceProject/BookingManagementServiceProject.csproj" />
+  <Project Path="BookingManagementTestProject/BookingManagementTestProject.csproj" Id="9a271016-da50-4b54-beb8-558a6434c0ba" />
+</Solution>
